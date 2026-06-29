@@ -1,4 +1,4 @@
-# 
+# Exclusivo Bumblebee extensiones. Con soporte comunitario y memoria contextual — optimizado para el máximo rendimiento y eficiencia.
 
 
 
